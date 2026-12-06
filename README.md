@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/ank-it750/Leetcode/tree/master/0268-missing-number) |
 | [0441-arranging-coins](https://github.com/ank-it750/Leetcode/tree/master/0441-arranging-coins) |
 | [2235-add-two-integers](https://github.com/ank-it750/Leetcode/tree/master/2235-add-two-integers) |
+| [2413-smallest-even-multiple](https://github.com/ank-it750/Leetcode/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/ank-it750/Leetcode/tree/master/2469-convert-the-temperature) |
 ## Bit Manipulation
 |  |
@@ -116,4 +117,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/ank-it750/Leetcode/tree/master/0069-sqrtx) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/ank-it750/Leetcode/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
